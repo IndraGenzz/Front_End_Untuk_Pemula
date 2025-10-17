@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabook</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="index.js"></script>
+</head>
+<body>
+    
+    <header>
+        <h1>Rabook</h1>
+        <p>Tempat banyak koleksi buku</p>
+    </header>
+
+    
+    <div class="container">
+        
+        <section class="input-section">
+            <h2>Tambah Buku Baru</h2>
+            <form id="bookForm">
+                <div class="form-group">
+                    <label for="bookTitle">Judul Buku</label>
+                    <input type="text" id="bookTitle" placeholder="Masukkan judul buku" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookAuthor">Penulis</label>
+                    <input type="text" id="bookAuthor" placeholder="Masukkan nama penulis" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bookYear">Tahun</label>
+                    <input type="number" id="bookYear" placeholder="Masukkan tahun terbit" required>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="bookIsComplete">
+                    <label for="bookIsComplete">Selesai dibaca</label>
+                </div>
+
+                <button type="submit" id="bookSubmit">
+                    <span id="formButtonText">Tambah Buku ke rak</span>
+                </button>
+            </form>
+        </section>
+
+        
+        <section class="search-section">
+            <h2>Cari Buku</h2>
+            <form id="searchBook">
+                <div class="form-group">
+                    <input type="text" id="searchBookTitle" placeholder="Cari berdasarkan judul buku...">
+                    <button type="submit">Cari</button>
+                </div>
+            </form>
+        </section>
+
+        
+        <div class="shelf-container">
+            
+            <section class="book-shelf">
+                <h2>Belum Selesai Dibaca</h2>
+                <div id="incompleteBookList" class="book-list">
+                    
+                </div>
+            </section>
+
+            
+            <section class="book-shelf">
+                <h2>Selesai Dibaca</h2>
+                <div id="completeBookList" class="book-list">
+                    
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <div id="deleteModal" class="modal">
+        <div class="modal-content">
+            <h3>Konfirmasi Hapus</h3>
+            <p>Apakah Anda yakin ingin menghapus buku ini?</p>
+            <div class="modal-actions">
+                <button id="confirmDelete" class="btn-danger">Hapus</button>
+                <button id="cancelDelete" class="btn-secondary">Batal</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
